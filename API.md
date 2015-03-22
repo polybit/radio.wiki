@@ -28,7 +28,7 @@ The player resource allows you to get the current state of the player, showing a
 |GET|/player|Get summary
 |GET, POST|/player/paused|Get or set pause|
 |GET, POST|/player/position|Get or set track position|
-|GET, POST, PUT|[/player/queue](#queue)|Get, set or modify queue|
+|GET, POST, PUT|[/player/queue](#playerqueue)|Get, set or modify queue|
 |GET, POST, PUT|/player/track|Get or set current track, or skip track (to next in queue)|
 |GET, POST|/player/volume|Get or set volume|
 
