@@ -36,16 +36,16 @@ The player resource allows you to get the current state of the player, showing a
 GET /player
 
     {
-	        "paused": true,
-	        "position": 5.749484062194824,
-	        "track": {
-			"duration": 252.935,
-			"meta": {},
-			"type": "audio/mp3",
-			"url": "https://……"
-		},
-		"version": "0b1bac195343d84304b3ca0a58acee53",
-		"volume": 40,
+        "paused": true,
+        "position": 5.749484062194824,
+        "track": {
+            "duration": 252.935,
+            "meta": {},
+            "type": "audio/mp3",
+            "url": "https://……"
+        },
+        "version": "0b1bac195343d84304b3ca0a58acee53",
+        "volume": 40,
     }
 
 |Name|Type|Description|
