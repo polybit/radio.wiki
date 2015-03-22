@@ -28,6 +28,7 @@ The player resource allows you to get the current state of the player, showing a
 |GET|/player|Get summary
 |GET, POST|/player/paused|Get or set pause|
 |GET, POST|/player/position|Get or set track position|
+|GET, POST, PUT|[/player/queue](#queue)|Get, set or modify queue|
 |GET, POST, PUT|/player/track|Get or set current track, or skip track (to next in queue)|
 |GET, POST|/player/volume|Get or set volume|
 
@@ -56,11 +57,11 @@ GET /player
 |version|32 char string|Random hash which updates when the track status changes|
 |volume|int|Volume of player between 0 and 100|
 
-## /queue
+## /player/queue
 The queue determines which songs will be played next and in which order. To reorder, change or delete the queue, a PUT request should be made with the updated queue.
 
 |Method|Resource|Description|
 |---|---|---|
-|GET|/queue|View queue list (list of tracks)|
-|POST|/queue|Add track to end of queue|
-|PUT|/queue|Apply changes to queue (get, change, put)
+|GET|/player/queue|View queue list (list of tracks)|
+|POST|/player/queue|Add track to end of queue|
+|PUT|/player/queue|Apply changes to queue (get, change, put)
