@@ -26,7 +26,7 @@ The player resource allows you to get the current state of the player, showing a
 |Method|Resource|Description|
 |---|---|---|
 |GET|/player|Get summary
-|GET, POST|/player/playback|Get or set playback (Play/Pause/Stop)|
+|GET, POST|/player/paused|Get or set pause|
 |GET, POST|/player/position|Get or set track position|
 |GET, POST, PUT|/player/track|Get or set current track, or skip track (to next in queue)|
 |GET, POST|/player/volume|Get or set volume|
@@ -36,9 +36,9 @@ The player resource allows you to get the current state of the player, showing a
 GET /player
 
     {
-	    "playback": "paused",
-		"position": 5.749484062194824,
-		"track": {
+	        "paused": true,
+	        "position": 5.749484062194824,
+	        "track": {
 			"duration": 252.935,
 			"meta": {},
 			"type": "audio/mp3",
@@ -50,7 +50,7 @@ GET /player
 
 |Name|Type|Description|
 |---|---|---|
-|playback|string|Enumeration ("playing", "paused", "stopped")|
+|paused|boolean|True if paused else false|
 |position|float|Current position of the track playing in seconds|
 |track|Track object|Current track playing|
 |version|32 char string|Random hash which updates when the track status changes|
