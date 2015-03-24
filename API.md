@@ -7,9 +7,10 @@ A track object contains information about a single track.
 |Name|Type|Description|
 |---|---|---|
 |duration|float|Duration of the track in seconds|
-|meta|Meta object|Meta information about the track|
+|meta|Meta object|Meta information about the track (May be unique to plugin)|
+|plugin|string|Name of plugin e.g. soundcloud|
 |type|string|Url resource type e.g. audio/mp3|
-|url|string|Streamable url for the track|
+|url|string|Url for the track (may not be streamable)|
 
 ## Meta object
 
@@ -65,3 +66,13 @@ The queue determines which songs will be played next and in which order. To reor
 |GET|/player/queue|View queue list (list of tracks)|
 |POST|/player/queue|Add track to end of queue|
 |PUT|/player/queue|Apply changes to queue (get, change, put)
+
+## /plugins/\<plugin\>
+The plugin resource allows requests to the installed plugins. For example GET /plugins/soundcloud/stream?url=https://... will return a streamable url from SoundCloud.
+
+####Example
+GET /plugins/soundcloud/url=https://soundcloud.com/alt-j/left-hand-free-lido-remix
+
+    {
+        "stream": "https://ec-media.sndcdn.com/..."
+    }
