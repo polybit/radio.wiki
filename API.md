@@ -71,7 +71,7 @@ The queue determines which songs will be played next and in which order. To reor
 The plugin resource allows requests to the installed plugins. For example GET /plugins/soundcloud/stream?url=https://... will return a streamable url from SoundCloud.
 
 ####Example
-GET /plugins/soundcloud/url=https://soundcloud.com/alt-j/left-hand-free-lido-remix
+GET /plugins/soundcloud/stream?url=https://soundcloud.com/alt-j/left-hand-free-lido-remix
 
     {
         "stream": "https://ec-media.sndcdn.com/..."
